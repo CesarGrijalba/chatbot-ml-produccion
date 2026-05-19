@@ -1,0 +1,6 @@
+gradio==4.44.1
+transformers
+torch
+accelerate
+sentencepiece
+pysentimiento
